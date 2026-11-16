@@ -3,6 +3,10 @@
 Free STL files for three open-hardware electronics projects by Datumforge: an outdoor LoRa mesh node
 enclosure, an FPV drone stack mounting set and a DIN-rail module housing.
 
+Also on Printables: [LoRa enclosure](https://www.printables.com/model/1916784) ·
+[FPV mounts](https://www.printables.com/model/1916791) ·
+[DIN-rail housing](https://www.printables.com/model/1916793)
+
 These are **printable meshes only**. The circuit boards they are made for (KiCad PCB, Gerbers, BOM, STEP,
 firmware) are sold separately as kits. Links are below each design.
 
