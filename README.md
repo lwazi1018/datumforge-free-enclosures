@@ -1,21 +1,25 @@
-# Datumforge free printable enclosures
+# Datumforge free printable parts
 
-Free STL files for three open-hardware electronics projects by Datumforge: an outdoor LoRa mesh node
-enclosure, an FPV drone stack mounting set and a DIN-rail module housing.
+Free STL files by Datumforge for LoRa / Meshtastic, FPV drone and DIN-rail electronics projects: three
+enclosure and mounting sets made for Datumforge boards, plus free parts that work with any hardware. **A new
+free part is added every two weeks.**
 
 Also on Printables: [LoRa enclosure](https://www.printables.com/model/1916784) ·
 [FPV mounts](https://www.printables.com/model/1916791) ·
-[DIN-rail housing](https://www.printables.com/model/1916793)
+[DIN-rail housing](https://www.printables.com/model/1916793) ·
+[Antenna pole mount](https://www.printables.com/model/1938711)
 
-These are **printable meshes only**. The circuit boards they are made for (KiCad PCB, Gerbers, BOM, STEP,
-firmware) are sold separately as kits. Links are below each design.
+These are **printable meshes only**. The circuit boards (KiCad PCB, Gerbers, BOM, STEP, firmware) are sold
+separately as kits. Links are below each design.
 
-> **Honest status:** every part here was generated from the PCB data with AI-assisted CadQuery scripts and
-> checked in CAD for 0 mm³ interference with the board model. None has been test-printed yet, and the
-> images are renders, not photos. If you print one, please open an issue with a photo and how it fit.
+> **Honest status:** every part here was generated with AI-assisted CadQuery scripts and checked in CAD
+> (0 mm³ interference with the board model or the reference parts it clamps to). None has been test-printed
+> yet, and the images are renders, not photos. If you print one, please open an issue with a photo and how
+> it fit.
 
 | Folder | What's inside | Fits |
 |---|---|---|
+| [`antenna-pole-mount/`](antenna-pole-mount/) | Antenna bracket for poles, SMA / RP-SMA and N-type versions | Any antenna with a bulkhead connector, poles 16-50 mm (**no kit needed**) |
 | [`lora-mesh-node-enclosure/`](lora-mesh-node-enclosure/) | Gasketed body, drip-edge lid, 35 mm pole bracket | Datumforge 70 x 50 mm ESP32-S3 + SX1262 node PCB and an 18650 cell |
 | [`fpv-hub-mounts/`](fpv-hub-mounts/) | TPU soft-mount spacers, VTX tray, RX holder, 30.5-to-20 and 30.5-to-25.5 adapters | 30.5 mm M3 stacks (spacers and adapters suit many stacks; tray is generic) |
 | [`rs485-din-enclosure/`](rs485-din-enclosure/) | TS35 DIN-rail base with printed spring latch, front cover (4 modules wide) | Datumforge 64 x 86 mm RS485/Modbus carrier PCB |
@@ -88,6 +92,35 @@ VTX tray in PETG (or TPU 95A), 4 walls, 40 % gyroid, plate down. Don't over-tigh
 four 0-10 V / 4-20 mA inputs (protected, **not isolated**), plus a Modbus slave firmware template.
 [Gumroad](https://datumforge.gumroad.com/l/njtms) ·
 [Cults3D](https://cults3d.com/en/3d-model/gadget/industrial-rs485-modbus-esp32-s3-din-rail-sensor-carrier-kicad-pcb-step-stl)
+
+---
+
+## 4. SMA / N-type antenna pole mount (free design #01, works with any antenna)
+
+![Antenna pole mount on a 32 mm pole](antenna-pole-mount/images/01-on-32mm-pole.jpg)
+
+Puts any antenna with a bulkhead (panel-mount) connector on a pole or mast: LoRa, Meshtastic, 868/915 MHz
+or any other SMA, RP-SMA or N-type antenna. No Datumforge kit needed.
+
+* `antenna-pole-mount-sma.stl`: 6.6 mm hole for SMA and RP-SMA bulkheads (1/4"-36 thread), 36 x 66 x 60 mm
+* `antenna-pole-mount-n.stl`: 16.2 mm hole for N-type bulkheads (5/8"-24 thread), 36 x 76 x 60 mm
+* 90° V-groove sits on round poles from 16 to 50 mm (checked in CAD on 16, 25, 32, 40 and 50 mm poles)
+* Two 14 x 4 mm slots for worm-drive hose clamps (9 or 12 mm bands) or zip ties
+* 4 mm shelf with a gusset; the antenna stands about 56 mm (SMA) or 62 mm (N-type) out from the pole
+
+**Print:** PETG or ASA (not PLA outdoors). On its side exactly as exported (the STLs are already oriented),
+no supports. 0.2 mm layers, 4 walls, 40 % infill. If the connector thread is tight, run a drill of the same
+size through the hole.
+
+**Hardware:** 1 bulkhead connector or antenna (thread long enough for a 4 mm panel plus washer and nut),
+2 stainless hose clamps sized for your pole or 2 UV-resistant zip ties.
+
+**Want a node to go with it? (paid kit):** the LoRa Solar Mesh Node above.
+[Gumroad](https://datumforge.gumroad.com/l/ugeeoc) ·
+[Cults3D](https://cults3d.com/en/3d-model/tool/esp32-s3-lora-solar-mesh-node-kicad-pcb-step-stl-enclosure-firmware)
+
+Also free on [Cults3D](https://cults3d.com/en/3d-model/gadget/sma-n-type-antenna-pole-mount-for-lora-meshtastic-16-50-mm-poles-hose-clam) ·
+[Printables](https://www.printables.com/model/1938711)
 
 ---
 
