@@ -12,6 +12,10 @@ Also on Printables: [LoRa enclosure](https://www.printables.com/model/1916784) �
 These are **printable meshes only**. The circuit boards (KiCad PCB, Gerbers, BOM, STEP, firmware) are sold
 separately as kits. Links are below each design.
 
+**Holiday sale: the full kits are 25 % off until 31 December** ([Cults3D](https://cults3d.com/en/users/Datumforge) · [Gumroad](https://datumforge.gumroad.com)).
+
+<a href="https://datumforge.gumroad.com/l/ugeeoc"><img src="ads/ad-lora-square.jpg" width="32%" alt="Solar LoRa mesh node kit"></a> <a href="https://datumforge.gumroad.com/l/pgikmu"><img src="ads/ad-fpv-square.jpg" width="32%" alt="FPV power hub kit"></a> <a href="https://datumforge.gumroad.com/l/njtms"><img src="ads/ad-rs485-square.jpg" width="32%" alt="RS485 Modbus DIN-rail kit"></a>
+
 > **Honest status:** every part here was generated with AI-assisted CadQuery scripts and checked in CAD
 > (0 mm³ interference with the board model or the reference parts it clamps to). None has been test-printed
 > yet, and the images are renders, not photos. If you print one, please open an issue with a photo and how
