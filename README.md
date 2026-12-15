@@ -19,6 +19,7 @@ separately as kits. Links are below each design.
 
 | Folder | What's inside | Fits |
 |---|---|---|
+| [`elrs-antenna-mount/`](elrs-antenna-mount/) | ELRS receiver antenna mount, two tubes at 90°, 30.5 x 30.5 mm (M3) and 20 x 20 mm (M2) versions | Any FPV quad with a 30.5 or 20 mm stack and U.FL T-antennas (**no kit needed**) |
 | [`antenna-pole-mount/`](antenna-pole-mount/) | Antenna bracket for poles, SMA / RP-SMA and N-type versions | Any antenna with a bulkhead connector, poles 16-50 mm (**no kit needed**) |
 | [`lora-mesh-node-enclosure/`](lora-mesh-node-enclosure/) | Gasketed body, drip-edge lid, 35 mm pole bracket | Datumforge 70 x 50 mm ESP32-S3 + SX1262 node PCB and an 18650 cell |
 | [`fpv-hub-mounts/`](fpv-hub-mounts/) | TPU soft-mount spacers, VTX tray, RX holder, 30.5-to-20 and 30.5-to-25.5 adapters | 30.5 mm M3 stacks (spacers and adapters suit many stacks; tray is generic) |
@@ -121,6 +122,32 @@ size through the hole.
 
 Also free on [Cults3D](https://cults3d.com/en/3d-model/gadget/sma-n-type-antenna-pole-mount-for-lora-meshtastic-16-50-mm-poles-hose-clam) ·
 [Printables](https://www.printables.com/model/1938711)
+
+---
+
+## 5. ELRS receiver antenna mount for 30x30 and 20x20 stacks (free design #02, works with any FPV quad)
+
+![ELRS antenna mount on a 30.5 mm stack](elrs-antenna-mount/images/01-on-30x30-stack.jpg)
+
+Holds two ELRS (ExpressLRS) receiver antennas at 90° to each other, up and away from the props and carbon
+frame. A thin frame sits on top of the flight-controller stack under the stack nuts. No Datumforge kit needed.
+
+* `elrs-antenna-mount-30x30.stl`: 30.5 x 30.5 mm stack, 3.4 mm holes for M3 screws, 60 x 39 x 41 mm
+* `elrs-antenna-mount-20x20.stl`: 20 x 20 mm stack, 2.4 mm holes for M2 screws, 60 x 28 x 41 mm
+* Two tubes at 45° from vertical (90° apart), 1.8 mm bore for the 1.13 / 1.37 mm micro-coax on U.FL / IPEX
+  antennas; the T-bar sticks out of the top of the tube
+* Coax enters at the side of the post; tubes offset so the bores never cross
+* Checked in CAD against a flight-controller board, the four stack screws, the nuts and the coax (0 mm³ overlap)
+
+**Print:** TPU 95A (recommended) or PETG. Flat exactly as exported, no supports (tubes rise at 45°, teardrop
+bores). 0.2 mm layers, 3 walls, 30 % infill, print TPU slowly.
+
+**Hardware:** your existing stack screws and nuts (you may need screws 3 mm longer), 1 or 2 ELRS antennas on
+U.FL coax (for example 65 mm or 95 mm T-antennas), optional glue or heat shrink to stop the coax sliding.
+
+**Want cleaner power for your VTX and receiver? (paid kit):** the FPV Power & Filter Hub above.
+[Gumroad](https://datumforge.gumroad.com/l/pgikmu) ·
+[Cults3D](https://cults3d.com/en/3d-model/gadget/fpv-digital-vtx-elrs-power-filter-hub-3s-5s-kicad-pcb-step-stl-mounts)
 
 ---
 
