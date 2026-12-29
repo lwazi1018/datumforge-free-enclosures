@@ -12,11 +12,25 @@ Also on Printables: [LoRa enclosure](https://www.printables.com/model/1916784) �
 These are **printable meshes only**. The circuit boards (KiCad PCB, Gerbers, BOM, STEP, firmware) are sold
 separately as kits. Links are below each design.
 
+## New: simple prints for the home
+
+<a href="https://datumforge.gumroad.com/l/ktnoqw"><img src="ads/home-cable-tidy-pack.jpg" width="32%" alt="Cable Tidy Pack"></a> <a href="https://datumforge.gumroad.com/l/suqmlr"><img src="ads/home-battery-organiser.jpg" width="32%" alt="Battery Organiser"></a> <a href="https://datumforge.gumroad.com/l/frakqa"><img src="ads/home-self-watering-planter.jpg" width="32%" alt="Self-Watering Planter"></a>
+
+* **Cable Tidy Pack** ($3.99): 7 small parts that stop charging cables falling behind the desk. [Gumroad](https://datumforge.gumroad.com/l/ktnoqw) · [Cults3D](https://cults3d.com/en/3d-model/home/cable-tidy-pack-desk-cable-dock-clips-under-desk-hooks-and-cable-winder)
+* **Battery Organiser** ($3.99): 5 drawer trays for AA, AAA, C, D, 9V and coin cells. [Gumroad](https://datumforge.gumroad.com/l/suqmlr) · [Cults3D](https://cults3d.com/en/3d-model/home/battery-organiser-drawer-trays-for-aa-aaa-c-d-9v-and-coin-cells)
+* **Self-Watering Planter** ($4.99): fluted plant pot in 3 sizes with a hidden water tank. [Gumroad](https://datumforge.gumroad.com/l/frakqa) · [Cults3D](https://cults3d.com/en/3d-model/home/self-watering-planter-fluted-plant-pot-in-3-sizes-with-hidden-water-tank)
+
+Paid files, no supports needed, PLA or PETG. The pictures are 3D renders; these items have not been test-printed yet.
+
+## Electronics kits
+
 **Holiday sale: the full kits are 25 % off until 31 December** ([Cults3D](https://cults3d.com/en/users/Datumforge) · [Gumroad](https://datumforge.gumroad.com)).
 
 <a href="https://datumforge.gumroad.com/l/ugeeoc"><img src="ads/ad-lora-square.jpg" width="32%" alt="Solar LoRa mesh node kit"></a> <a href="https://datumforge.gumroad.com/l/pgikmu"><img src="ads/ad-fpv-square.jpg" width="32%" alt="FPV power hub kit"></a> <a href="https://datumforge.gumroad.com/l/njtms"><img src="ads/ad-rs485-square.jpg" width="32%" alt="RS485 Modbus DIN-rail kit"></a>
 
-> **Honest status:** every part here was generated with AI-assisted CadQuery scripts and checked in CAD
+## The free parts
+
+> **Honest status:** every free part here was generated with AI-assisted CadQuery scripts and checked in CAD
 > (0 mm³ interference with the board model or the reference parts it clamps to). None has been test-printed
 > yet, and the images are renders, not photos. If you print one, please open an issue with a photo and how
 > it fit.
