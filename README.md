@@ -14,6 +14,21 @@ separately as kits. Links are below each design.
 
 ## New: simple prints for the home
 
+### Six more, added 30 December 2026
+
+<a href="https://datumforge.gumroad.com/l/nccsx"><img src="ads/home-thick-cable-pack.jpg" width="32%" alt="Thick Cable Tidy Pack"></a> <a href="https://datumforge.gumroad.com/l/caunpy"><img src="ads/home-desk-edge-clips.jpg" width="32%" alt="Desk Edge Cable Clips"></a> <a href="https://datumforge.gumroad.com/l/aizso"><img src="ads/home-battery-wall-dispenser.jpg" width="32%" alt="Wall Battery Dispenser"></a>
+
+<a href="https://datumforge.gumroad.com/l/wcrhno"><img src="ads/home-lithium-battery-boxes.jpg" width="32%" alt="18650 and 21700 Battery Boxes"></a> <a href="https://datumforge.gumroad.com/l/nwyhtt"><img src="ads/home-spiral-planter.jpg" width="32%" alt="Spiral Self-Watering Planter"></a> <a href="https://datumforge.gumroad.com/l/yjwai"><img src="ads/home-windowsill-herb-box.jpg" width="32%" alt="Windowsill Herb Box"></a>
+
+* **Thick Cable Tidy Pack** ($3.99): power strip hooks, docks for thick cables and a laptop charger winder. [Gumroad](https://datumforge.gumroad.com/l/nccsx) · [Cults3D](https://cults3d.com/en/3d-model/home/thick-cable-tidy-pack-under-desk-power-strip-holder-cable-dock-and-charger-win)
+* **Desk Edge Cable Clips** ($3.99): no tape and no screws, in 11 sizes for desks 16 to 38 mm thick, plus a headphone hook. [Gumroad](https://datumforge.gumroad.com/l/caunpy) · [Cults3D](https://cults3d.com/en/3d-model/home/desk-edge-cable-clips-no-tape-no-screws-for-16-to-38-mm-desks-plus-headphone)
+* **Wall Battery Dispenser** ($3.99): AA, AAA, C and D. Load at the top, take one from the bottom. [Gumroad](https://datumforge.gumroad.com/l/aizso) · [Cults3D](https://cults3d.com/en/3d-model/home/wall-battery-dispenser-aa-aaa-c-and-d-holders-load-at-the-top-take-from-the)
+* **18650 and 21700 Battery Boxes** ($3.99): storage boxes with lids, plus 26650 and CR123A. [Gumroad](https://datumforge.gumroad.com/l/wcrhno) · [Cults3D](https://cults3d.com/en/3d-model/home/18650-and-21700-battery-storage-boxes-with-lids-plus-26650-and-cr123a)
+* **Spiral Self-Watering Planter** ($4.99): twisted plant pot in 4 sizes, with saucers. [Gumroad](https://datumforge.gumroad.com/l/nwyhtt) · [Cults3D](https://cults3d.com/en/3d-model/home/spiral-self-watering-planter-twisted-plant-pot-in-4-sizes-with-saucers)
+* **Windowsill Herb Box** ($4.99): self-watering box for 3 herbs, with a drip tray. [Gumroad](https://datumforge.gumroad.com/l/yjwai) · [Cults3D](https://cults3d.com/en/3d-model/home/windowsill-herb-box-self-watering-planter-for-3-herbs-with-drip-tray)
+
+### The first three
+
 <a href="https://datumforge.gumroad.com/l/ktnoqw"><img src="ads/home-cable-tidy-pack.jpg" width="32%" alt="Cable Tidy Pack"></a> <a href="https://datumforge.gumroad.com/l/suqmlr"><img src="ads/home-battery-organiser.jpg" width="32%" alt="Battery Organiser"></a> <a href="https://datumforge.gumroad.com/l/frakqa"><img src="ads/home-self-watering-planter.jpg" width="32%" alt="Self-Watering Planter"></a>
 
 * **Cable Tidy Pack** ($3.99): 7 small parts that stop charging cables falling behind the desk. [Gumroad](https://datumforge.gumroad.com/l/ktnoqw) · [Cults3D](https://cults3d.com/en/3d-model/home/cable-tidy-pack-desk-cable-dock-clips-under-desk-hooks-and-cable-winder)
