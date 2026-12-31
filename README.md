@@ -14,6 +14,23 @@ separately as kits. Links are below each design.
 
 ## New: simple prints for the home
 
+### Little Places: three playful ones, added 31 December 2026
+
+<a href="https://datumforge.gumroad.com/l/fbftxt"><img src="ads/home-key-harbour.jpg" width="32%" alt="Key Harbour"></a> <a href="https://datumforge.gumroad.com/l/ausqiq"><img src="ads/home-lighthouse-sign.jpg" width="32%" alt="Lighthouse Desk Sign"></a> <a href="https://datumforge.gumroad.com/l/ssvfhl"><img src="ads/home-habit-garden.jpg" width="32%" alt="Habit Garden"></a>
+
+* **Key Harbour** ($5.99): a wall key holder where every keyring is a little boat. An empty berth means that person is out. [Gumroad](https://datumforge.gumroad.com/l/fbftxt) · [Cults3D](https://cults3d.com/en/3d-model/home/key-harbour-wall-key-holder-where-every-keyring-is-a-little-boat)
+* **Lighthouse Desk Sign** ($5.99): turn the lantern to show FREE, BUSY, ON A CALL or BACK SOON. Holds a battery tealight. [Gumroad](https://datumforge.gumroad.com/l/ausqiq) · [Cults3D](https://cults3d.com/en/3d-model/home/lighthouse-desk-sign-turn-the-lantern-to-show-free-busy-on-a-call-or-back-soo)
+* **Habit Garden** ($5.99): a 31-day habit tracker. Plant a flower for every day you keep the habit. [Gumroad](https://datumforge.gumroad.com/l/ssvfhl) · [Cults3D](https://cults3d.com/en/3d-model/home/habit-garden-31-day-habit-tracker-where-you-plant-a-flower-every-day)
+
+### Four more for everyday, added 31 December 2026
+
+<a href="https://datumforge.gumroad.com/l/fcflkz"><img src="ads/home-drawer-bins.jpg" width="24%" alt="Drawer Bins"></a> <a href="https://datumforge.gumroad.com/l/ruwjyp"><img src="ads/home-bag-clips.jpg" width="24%" alt="Bag Clips"></a> <a href="https://datumforge.gumroad.com/l/oprewe"><img src="ads/home-phone-tablet-stands.jpg" width="24%" alt="Phone and Tablet Stands"></a> <a href="https://datumforge.gumroad.com/l/jxncza"><img src="ads/home-sink-set.jpg" width="24%" alt="Self-Draining Sink Set"></a>
+
+* **Drawer Bins** ($3.99): mix-and-match drawer trays in 6 sizes and 2 heights, with a scoop front. [Gumroad](https://datumforge.gumroad.com/l/fcflkz) · [Cults3D](https://cults3d.com/en/3d-model/home/drawer-bins-mix-and-match-drawer-organiser-trays-in-6-sizes-and-2-heights)
+* **Bag Clips** ($3.99): slide-on clips in 4 lengths that close the whole width of the bag. [Gumroad](https://datumforge.gumroad.com/l/ruwjyp) · [Cults3D](https://cults3d.com/en/3d-model/home/bag-clips-in-4-sizes-slide-on-food-bag-sealer-for-coffee-pasta-crisps-and-flo)
+* **Phone and Tablet Stands** ($3.99): a desk stand with a cable hole, a tablet stand and a flat travel stand. [Gumroad](https://datumforge.gumroad.com/l/oprewe) · [Cults3D](https://cults3d.com/en/3d-model/home/phone-and-tablet-stands-desk-stand-with-cable-hole-tablet-stand-and-flat-trave)
+* **Self-Draining Sink Set** ($3.99): soap dish, sponge holder and brush cup that drain into the sink. [Gumroad](https://datumforge.gumroad.com/l/jxncza) · [Cults3D](https://cults3d.com/en/3d-model/home/self-draining-sink-set-soap-dish-sponge-holder-and-brush-cup-that-drain-into-t)
+
 ### Six more, added 30 December 2026
 
 <a href="https://datumforge.gumroad.com/l/nccsx"><img src="ads/home-thick-cable-pack.jpg" width="32%" alt="Thick Cable Tidy Pack"></a> <a href="https://datumforge.gumroad.com/l/caunpy"><img src="ads/home-desk-edge-clips.jpg" width="32%" alt="Desk Edge Cable Clips"></a> <a href="https://datumforge.gumroad.com/l/aizso"><img src="ads/home-battery-wall-dispenser.jpg" width="32%" alt="Wall Battery Dispenser"></a>
