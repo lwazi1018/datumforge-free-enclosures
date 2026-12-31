@@ -7,12 +7,22 @@ free part is added every two weeks.**
 Also on Printables: [LoRa enclosure](https://www.printables.com/model/1916784) ·
 [FPV mounts](https://www.printables.com/model/1916791) ·
 [DIN-rail housing](https://www.printables.com/model/1916793) ·
-[Antenna pole mount](https://www.printables.com/model/1938711)
+[Antenna pole mount](https://www.printables.com/model/1938711) ·
+[ELRS antenna mount](https://www.printables.com/model/1991696) ·
+[Viking longship keyring](https://www.printables.com/model/1991689)
 
 These are **printable meshes only**. The circuit boards (KiCad PCB, Gerbers, BOM, STEP, firmware) are sold
 separately as kits. Links are below each design.
 
 ## New: simple prints for the home
+
+### Free: a Viking longship for your keys, added 31 December 2026
+
+<a href="longship-keyring/longship-keyring.stl"><img src="longship-keyring/images/01-longship-keyring.jpg" width="48%" alt="Viking longship keyring"></a> <a href="https://datumforge.gumroad.com/l/fbftxt"><img src="longship-keyring/images/04-in-the-key-harbour.jpg" width="48%" alt="The longship in the Key Harbour"></a>
+
+One piece, about 47 x 68 x 13 mm, prints lying flat without supports. PLA or PETG, 0.2 mm layers, 4 walls, 40 % infill. It works by itself as a normal keyring, and it also fits the berths of the Key Harbour below.
+
+**Free download:** [STL](longship-keyring/longship-keyring.stl) · [3MF](longship-keyring/longship-keyring.3mf) · also on [Printables](https://www.printables.com/model/1991689), [Thingiverse](https://www.thingiverse.com/thing:7463852) and [Cults3D](https://cults3d.com/en/3d-model/jewelry/viking-longship-keyring-dragon-head-striped-sail-prints-flat-without-supports)
 
 ### Little Places: three playful ones, added 31 December 2026
 
@@ -52,7 +62,7 @@ separately as kits. Links are below each design.
 * **Battery Organiser** ($3.99): 5 drawer trays for AA, AAA, C, D, 9V and coin cells. [Gumroad](https://datumforge.gumroad.com/l/suqmlr) · [Cults3D](https://cults3d.com/en/3d-model/home/battery-organiser-drawer-trays-for-aa-aaa-c-d-9v-and-coin-cells)
 * **Self-Watering Planter** ($4.99): fluted plant pot in 3 sizes with a hidden water tank. [Gumroad](https://datumforge.gumroad.com/l/frakqa) · [Cults3D](https://cults3d.com/en/3d-model/home/self-watering-planter-fluted-plant-pot-in-3-sizes-with-hidden-water-tank)
 
-Paid files, no supports needed, PLA or PETG. The pictures are 3D renders; these items have not been test-printed yet.
+The files are paid, apart from the free longship. No supports needed, PLA or PETG. The pictures are 3D renders; these items have not been test-printed yet.
 
 ## Electronics kits
 
@@ -69,6 +79,7 @@ Paid files, no supports needed, PLA or PETG. The pictures are 3D renders; these 
 
 | Folder | What's inside | Fits |
 |---|---|---|
+| [`longship-keyring/`](longship-keyring/) | Viking longship keyring, one piece | Any keys (**no kit needed**), and the berths of the Key Harbour |
 | [`elrs-antenna-mount/`](elrs-antenna-mount/) | ELRS receiver antenna mount, two tubes at 90°, 30.5 x 30.5 mm (M3) and 20 x 20 mm (M2) versions | Any FPV quad with a 30.5 or 20 mm stack and U.FL T-antennas (**no kit needed**) |
 | [`antenna-pole-mount/`](antenna-pole-mount/) | Antenna bracket for poles, SMA / RP-SMA and N-type versions | Any antenna with a bulkhead connector, poles 16-50 mm (**no kit needed**) |
 | [`lora-mesh-node-enclosure/`](lora-mesh-node-enclosure/) | Gasketed body, drip-edge lid, 35 mm pole bracket | Datumforge 70 x 50 mm ESP32-S3 + SX1262 node PCB and an 18650 cell |
@@ -198,6 +209,10 @@ U.FL coax (for example 65 mm or 95 mm T-antennas), optional glue or heat shrink 
 **Want cleaner power for your VTX and receiver? (paid kit):** the FPV Power & Filter Hub above.
 [Gumroad](https://datumforge.gumroad.com/l/pgikmu) ·
 [Cults3D](https://cults3d.com/en/3d-model/gadget/fpv-digital-vtx-elrs-power-filter-hub-3s-5s-kicad-pcb-step-stl-mounts)
+
+Also free on [Cults3D](https://cults3d.com/en/3d-model/gadget/elrs-receiver-antenna-mount-for-fpv-drones-30x30-m3-and-20x20-m2-stacks-90) ·
+[Printables](https://www.printables.com/model/1991696) ·
+[Thingiverse](https://www.thingiverse.com/thing:7463853)
 
 ---
 
