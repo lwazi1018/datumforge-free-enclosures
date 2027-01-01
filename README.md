@@ -79,6 +79,7 @@ The files are paid, apart from the free longship. No supports needed, PLA or PET
 
 | Folder | What's inside | Fits |
 |---|---|---|
+| [`din-rail-clip-plate/`](din-rail-clip-plate/) | Snap-on TS35 DIN-rail plate with a 10 mm M3 grid, 70 mm and 110 mm wide versions | 35 x 7.5 mm DIN rail, perfboard and boards with M3 holes (**no kit needed**) |
 | [`longship-keyring/`](longship-keyring/) | Viking longship keyring, one piece | Any keys (**no kit needed**), and the berths of the Key Harbour |
 | [`elrs-antenna-mount/`](elrs-antenna-mount/) | ELRS receiver antenna mount, two tubes at 90°, 30.5 x 30.5 mm (M3) and 20 x 20 mm (M2) versions | Any FPV quad with a 30.5 or 20 mm stack and U.FL T-antennas (**no kit needed**) |
 | [`antenna-pole-mount/`](antenna-pole-mount/) | Antenna bracket for poles, SMA / RP-SMA and N-type versions | Any antenna with a bulkhead connector, poles 16-50 mm (**no kit needed**) |
@@ -213,6 +214,37 @@ U.FL coax (for example 65 mm or 95 mm T-antennas), optional glue or heat shrink 
 Also free on [Cults3D](https://cults3d.com/en/3d-model/gadget/elrs-receiver-antenna-mount-for-fpv-drones-30x30-m3-and-20x20-m2-stacks-90) ·
 [Printables](https://www.printables.com/model/1991696) ·
 [Thingiverse](https://www.thingiverse.com/thing:7463853)
+
+---
+
+## 6. DIN-rail clip plate with an M3 grid (free design #03, works with any 35 mm DIN rail)
+
+![DIN-rail clip plate on a 35 x 7.5 mm rail](din-rail-clip-plate/images/01-on-din-rail.jpg)
+
+Puts a bare electronics board on a 35 mm DIN rail: perfboard, prototypes, relay boards or dev boards. It hooks
+over the top of the rail and snaps on at the bottom. No Datumforge kit needed.
+
+* `din-rail-clip-plate-70mm.stl`: 70 mm wide, 34 mounting positions, 70 x 92 x 10.3 mm
+* `din-rail-clip-plate-110mm.stl`: 110 mm wide, 54 mounting positions, 110 x 92 x 10.3 mm
+* For EN 60715 / TS35 top-hat rail, 35 x 7.5 mm, 1 mm thick
+* Three rows of M3 holes on a 10 mm grid, plus slots with 6 mm of adjustment at the top and bottom; hex pockets
+  on the back keep the nuts below the surface
+* Spring latch with a screwdriver tab. Its strength is calculated, not measured
+* Boards with other hole spacings: use a piece of perfboard drilled to match the grid, or small zip ties
+* Checked in CAD against the rail, the panel, nuts, screws and an example board (0 mm³ overlap)
+
+**Print:** PETG, ABS or ASA. Flat exactly as exported (front face on the bed), no supports. 0.2 mm layers,
+4 walls, 40 % infill. Check that the thin slots around the latch are open before the first use.
+
+**Hardware:** 4 M3 screws, 4 standard M3 nuts and 4 spacers of 5 mm or more (M3 x 12 suits a 1.6 mm board on
+5 mm spacers). Keep screw tips less than 5 mm past the back of the plate. For low-voltage electronics: this is an
+open plate, not an enclosure, so do not use it for exposed mains wiring.
+
+**Want a ready-made DIN-rail controller? (paid kit):** the RS485/Modbus DIN-Rail Carrier above.
+[Gumroad](https://datumforge.gumroad.com/l/njtms) ·
+[Cults3D](https://cults3d.com/en/3d-model/gadget/industrial-rs485-modbus-esp32-s3-din-rail-sensor-carrier-kicad-pcb-step-stl)
+
+Also free on [Thingiverse](https://www.thingiverse.com/thing:7464591)
 
 ---
 

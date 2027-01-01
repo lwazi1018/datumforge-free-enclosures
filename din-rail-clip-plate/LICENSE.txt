@@ -1,0 +1,10 @@
+TS35 DIN-rail clip plate with an M3 grid, 70 mm and 110 mm versions (free design #03)
+Copyright (c) 2027 Datumforge Hardware Studio.
+
+Licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0):
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+You may download and print these parts for your own non-commercial use and share the original, unmodified
+files with credit to Datumforge. You may not sell prints or files, or distribute modified versions.
+
+These files are provided as is, without warranty. They have not yet been test-printed.
