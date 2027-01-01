@@ -66,8 +66,6 @@ The files are paid, apart from the free longship. No supports needed, PLA or PET
 
 ## Electronics kits
 
-**Holiday sale: the full kits are 25 % off until 31 December** ([Cults3D](https://cults3d.com/en/users/Datumforge) · [Gumroad](https://datumforge.gumroad.com)).
-
 <a href="https://datumforge.gumroad.com/l/ugeeoc"><img src="ads/ad-lora-square.jpg" width="32%" alt="Solar LoRa mesh node kit"></a> <a href="https://datumforge.gumroad.com/l/pgikmu"><img src="ads/ad-fpv-square.jpg" width="32%" alt="FPV power hub kit"></a> <a href="https://datumforge.gumroad.com/l/njtms"><img src="ads/ad-rs485-square.jpg" width="32%" alt="RS485 Modbus DIN-rail kit"></a>
 
 ## The free parts
