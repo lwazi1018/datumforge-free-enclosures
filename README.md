@@ -24,20 +24,36 @@ One piece, about 47 x 68 x 13 mm, prints lying flat without supports. PLA or PET
 
 **Free download:** [STL](longship-keyring/longship-keyring.stl) · [3MF](longship-keyring/longship-keyring.3mf) · also on [Printables](https://www.printables.com/model/1991689), [Thingiverse](https://www.thingiverse.com/thing:7463852) and [Cults3D](https://cults3d.com/en/3d-model/jewelry/viking-longship-keyring-dragon-head-striped-sail-prints-flat-without-supports)
 
-### Little Places: three playful ones, added 31 December 2026
+### Start with these three
 
-<a href="https://datumforge.gumroad.com/l/fbftxt"><img src="ads/home-key-harbour.jpg" width="32%" alt="Key Harbour"></a> <a href="https://datumforge.gumroad.com/l/ausqiq"><img src="ads/home-lighthouse-sign.jpg" width="32%" alt="Lighthouse Desk Sign"></a> <a href="https://datumforge.gumroad.com/l/ssvfhl"><img src="ads/home-habit-garden.jpg" width="32%" alt="Habit Garden"></a>
+<a href="https://datumforge.gumroad.com/l/fbftxt"><img src="ads/home-key-harbour.jpg" width="32%" alt="Key Harbour"></a> <a href="https://datumforge.gumroad.com/l/ruwjyp"><img src="ads/home-bag-clips.jpg" width="32%" alt="Bag Clips"></a> <a href="https://datumforge.gumroad.com/l/ktnoqw"><img src="ads/home-cable-tidy-pack.jpg" width="32%" alt="Cable Tidy Pack"></a>
 
 * **Key Harbour** ($5.99): a wall key holder where every keyring is a little boat. An empty berth means that person is out. [Gumroad](https://datumforge.gumroad.com/l/fbftxt) · [Cults3D](https://cults3d.com/en/3d-model/home/key-harbour-wall-key-holder-where-every-keyring-is-a-little-boat)
+* **Bag Clips** ($3.99): slide-on clips in 4 lengths that close the whole width of the bag. [Gumroad](https://datumforge.gumroad.com/l/ruwjyp) · [Cults3D](https://cults3d.com/en/3d-model/home/bag-clips-in-4-sizes-slide-on-food-bag-sealer-for-coffee-pasta-crisps-and-flo)
+* **Cable Tidy Pack** ($3.99): 7 small parts that stop charging cables falling behind the desk. [Gumroad](https://datumforge.gumroad.com/l/ktnoqw) · [Cults3D](https://cults3d.com/en/3d-model/home/cable-tidy-pack-desk-cable-dock-clips-under-desk-hooks-and-cable-winder)
+
+### Photo swap: get the Key Harbour free
+
+<a href="https://www.thingiverse.com/thing:7463852"><img src="ads/ad-photo-swap-wide.jpg" width="70%" alt="Print the free Viking keyring, send a photo, get the Key Harbour files free"></a>
+
+1. Print the free Viking keyring above.
+2. Post a photo of it on the [Thingiverse page](https://www.thingiverse.com/thing:7463852), as a Make or in the comments.
+3. You get the Key Harbour files (normally $5.99) free, by private message, within a week.
+
+Any honest photo counts, also when the print went wrong. Please say if your photo may be shown on these pages; you get the files either way. One per person, until 31 March 2027.
+
+### Little Places: two more playful ones, added 31 December 2026
+
+<a href="https://datumforge.gumroad.com/l/ausqiq"><img src="ads/home-lighthouse-sign.jpg" width="32%" alt="Lighthouse Desk Sign"></a> <a href="https://datumforge.gumroad.com/l/ssvfhl"><img src="ads/home-habit-garden.jpg" width="32%" alt="Habit Garden"></a>
+
 * **Lighthouse Desk Sign** ($5.99): turn the lantern to show FREE, BUSY, ON A CALL or BACK SOON. Holds a battery tealight. [Gumroad](https://datumforge.gumroad.com/l/ausqiq) · [Cults3D](https://cults3d.com/en/3d-model/home/lighthouse-desk-sign-turn-the-lantern-to-show-free-busy-on-a-call-or-back-soo)
 * **Habit Garden** ($5.99): a 31-day habit tracker. Plant a flower for every day you keep the habit. [Gumroad](https://datumforge.gumroad.com/l/ssvfhl) · [Cults3D](https://cults3d.com/en/3d-model/home/habit-garden-31-day-habit-tracker-where-you-plant-a-flower-every-day)
 
-### Four more for everyday, added 31 December 2026
+### Three more for everyday, added 31 December 2026
 
-<a href="https://datumforge.gumroad.com/l/fcflkz"><img src="ads/home-drawer-bins.jpg" width="24%" alt="Drawer Bins"></a> <a href="https://datumforge.gumroad.com/l/ruwjyp"><img src="ads/home-bag-clips.jpg" width="24%" alt="Bag Clips"></a> <a href="https://datumforge.gumroad.com/l/oprewe"><img src="ads/home-phone-tablet-stands.jpg" width="24%" alt="Phone and Tablet Stands"></a> <a href="https://datumforge.gumroad.com/l/jxncza"><img src="ads/home-sink-set.jpg" width="24%" alt="Self-Draining Sink Set"></a>
+<a href="https://datumforge.gumroad.com/l/fcflkz"><img src="ads/home-drawer-bins.jpg" width="32%" alt="Drawer Bins"></a> <a href="https://datumforge.gumroad.com/l/oprewe"><img src="ads/home-phone-tablet-stands.jpg" width="32%" alt="Phone and Tablet Stands"></a> <a href="https://datumforge.gumroad.com/l/jxncza"><img src="ads/home-sink-set.jpg" width="32%" alt="Self-Draining Sink Set"></a>
 
 * **Drawer Bins** ($3.99): mix-and-match drawer trays in 6 sizes and 2 heights, with a scoop front. [Gumroad](https://datumforge.gumroad.com/l/fcflkz) · [Cults3D](https://cults3d.com/en/3d-model/home/drawer-bins-mix-and-match-drawer-organiser-trays-in-6-sizes-and-2-heights)
-* **Bag Clips** ($3.99): slide-on clips in 4 lengths that close the whole width of the bag. [Gumroad](https://datumforge.gumroad.com/l/ruwjyp) · [Cults3D](https://cults3d.com/en/3d-model/home/bag-clips-in-4-sizes-slide-on-food-bag-sealer-for-coffee-pasta-crisps-and-flo)
 * **Phone and Tablet Stands** ($3.99): a desk stand with a cable hole, a tablet stand and a flat travel stand. [Gumroad](https://datumforge.gumroad.com/l/oprewe) · [Cults3D](https://cults3d.com/en/3d-model/home/phone-and-tablet-stands-desk-stand-with-cable-hole-tablet-stand-and-flat-trave)
 * **Self-Draining Sink Set** ($3.99): soap dish, sponge holder and brush cup that drain into the sink. [Gumroad](https://datumforge.gumroad.com/l/jxncza) · [Cults3D](https://cults3d.com/en/3d-model/home/self-draining-sink-set-soap-dish-sponge-holder-and-brush-cup-that-drain-into-t)
 
@@ -54,11 +70,10 @@ One piece, about 47 x 68 x 13 mm, prints lying flat without supports. PLA or PET
 * **Spiral Self-Watering Planter** ($4.99): twisted plant pot in 4 sizes, with saucers. [Gumroad](https://datumforge.gumroad.com/l/nwyhtt) · [Cults3D](https://cults3d.com/en/3d-model/home/spiral-self-watering-planter-twisted-plant-pot-in-4-sizes-with-saucers)
 * **Windowsill Herb Box** ($4.99): self-watering box for 3 herbs, with a drip tray. [Gumroad](https://datumforge.gumroad.com/l/yjwai) · [Cults3D](https://cults3d.com/en/3d-model/home/windowsill-herb-box-self-watering-planter-for-3-herbs-with-drip-tray)
 
-### The first three
+### Two more
 
-<a href="https://datumforge.gumroad.com/l/ktnoqw"><img src="ads/home-cable-tidy-pack.jpg" width="32%" alt="Cable Tidy Pack"></a> <a href="https://datumforge.gumroad.com/l/suqmlr"><img src="ads/home-battery-organiser.jpg" width="32%" alt="Battery Organiser"></a> <a href="https://datumforge.gumroad.com/l/frakqa"><img src="ads/home-self-watering-planter.jpg" width="32%" alt="Self-Watering Planter"></a>
+<a href="https://datumforge.gumroad.com/l/suqmlr"><img src="ads/home-battery-organiser.jpg" width="32%" alt="Battery Organiser"></a> <a href="https://datumforge.gumroad.com/l/frakqa"><img src="ads/home-self-watering-planter.jpg" width="32%" alt="Self-Watering Planter"></a>
 
-* **Cable Tidy Pack** ($3.99): 7 small parts that stop charging cables falling behind the desk. [Gumroad](https://datumforge.gumroad.com/l/ktnoqw) · [Cults3D](https://cults3d.com/en/3d-model/home/cable-tidy-pack-desk-cable-dock-clips-under-desk-hooks-and-cable-winder)
 * **Battery Organiser** ($3.99): 5 drawer trays for AA, AAA, C, D, 9V and coin cells. [Gumroad](https://datumforge.gumroad.com/l/suqmlr) · [Cults3D](https://cults3d.com/en/3d-model/home/battery-organiser-drawer-trays-for-aa-aaa-c-d-9v-and-coin-cells)
 * **Self-Watering Planter** ($4.99): fluted plant pot in 3 sizes with a hidden water tank. [Gumroad](https://datumforge.gumroad.com/l/frakqa) · [Cults3D](https://cults3d.com/en/3d-model/home/self-watering-planter-fluted-plant-pot-in-3-sizes-with-hidden-water-tank)
 
